@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>부산 취향 여행</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="hero">
+        <p class="eyebrow">BUSAN TRAVEL CURATOR</p>
+        <h1>오늘의 부산,<br /><span>내 취향대로</span> 발견하기</h1>
+        <p class="hero-copy">다른 웹사이트에서 선택된 테마를 Firebase에서 읽어 부산의 어울리는 장소를 추천해 드려요.</p>
+      </section>
+
+      <section class="content-card" aria-labelledby="recommendation-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow dark">YOUR THEME</p>
+            <h2 id="recommendation-title">추천 관광지</h2>
+          </div>
+          <button id="refresh-button" class="refresh-button" type="button">새로 추천받기 ↻</button>
+        </div>
+        <div id="theme-status" class="theme-status">테마를 불러오는 중이에요...</div>
+        <div id="places-grid" class="places-grid" aria-live="polite"></div>
+        <p id="empty-message" class="empty-message hidden"></p>
+      </section>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
